@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>NYSC ng — Dashboard</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="bg-image" aria-hidden="true"></div>
+  <div class="overlay" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <div class="brand">
+      <span class="seal" aria-hidden="true">🛡️</span>
+      <div>
+        <h1>NYSC ng</h1>
+        <p class="sub">Member Dashboard</p>
+      </div>
+    </div>
+    <div class="top-actions">
+      <button id="logoutBtn" class="btn outline">Logout</button>
+    </div>
+  </header>
+
+  <main class="container dashboard">
+    <section class="welcome">
+      <h2 id="welcomeMessage">Welcome</h2>
+      <p class="muted">Below is your profile summary</p>
+    </section>
+
+    <section class="profile-grid">
+      <article class="card profile-card" aria-labelledby="profileHeading">
+        <h3 id="profileHeading">Profile</h3>
+        <div class="profile-content">
+          <div class="avatar" aria-hidden="true">👤</div>
+          <div class="profile-details">
+            <p class="profile-name" id="fullName">Full Name</p>
+            <p class="profile-status"><strong>Status:</strong> <span id="statusBadge">Active</span></p>
+          </div>
+        </div>
+      </article>
+
+      <article class="card callup-card" aria-labelledby="callupHeading">
+        <h3 id="callupHeading">Call-Up Number</h3>
+        <div class="callup-body">
+          <label class="label">Call-Up Number</label>
+          <div class="callup-value" id="callUpNumber">—</div>
+          <div class="callup-note" id="callupNote">Call up number not available</div>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <script src="app.js" defer></script>
+</body>
+</html>

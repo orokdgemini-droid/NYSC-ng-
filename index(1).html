@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>NYSC ng — Login</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="bg-image" aria-hidden="true"></div>
+  <div class="overlay" aria-hidden="true"></div>
+
+  <main class="container">
+    <header class="header">
+      <div class="brand">
+        <span class="seal" aria-hidden="true">🛡️</span>
+        <div>
+          <h1>NYSC ng</h1>
+          <p class="sub">National Youth Service Corps — Portal</p>
+        </div>
+      </div>
+    </header>
+
+    <section class="card login-card" aria-labelledby="login-heading">
+      <h2 id="login-heading">Sign in to your account</h2>
+      <p class="lead">Access NYSC ng dashboard and profile information</p>
+
+      <form id="loginForm" novalidate>
+        <div class="form-group">
+          <label for="username">Username</label>
+          <input id="username" name="username" type="text" autocomplete="username" required aria-required="true" placeholder="your.username" />
+        </div>
+
+        <div class="form-group">
+          <label for="password">Password</label>
+          <input id="password" name="password" type="password" autocomplete="current-password" required aria-required="true" placeholder="••••••••" />
+        </div>
+
+        <div id="error" class="error" role="alert" aria-live="assertive" hidden></div>
+
+        <div class="actions">
+          <button id="loginBtn" class="btn primary" type="submit">Login</button>
+        </div>
+      </form>
+
+      <div class="note">
+        <small>Demo credentials: <strong>corper</strong> / <strong>nysc2026</strong></small>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <small>© NYSC ng — Government Service Portal</small>
+    </footer>
+  </main>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
